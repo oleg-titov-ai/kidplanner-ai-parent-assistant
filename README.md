@@ -738,3 +738,7 @@ Maintenance note: document timeout handling for AI responses so retries preserve
 ### Privacy-safe appeal summary export
 
 If caregivers can export an appeal summary, keep it limited to coarse milestones such as submitted, acknowledged, decided, and closed. Require an explicit request from an affected caregiver, omit reviewer notes and child or household evidence, and issue a short-lived, single-purpose export rather than a reusable record bundle.
+
+### Age-band transitions
+
+When a child moves into a new activity age band, ask an authorized caregiver to confirm the change before adapting recommendations. Store only the minimum age-band state needed for planning, avoid exposing or inferring an exact birth date, preserve existing household permissions, and make the transition reversible if the profile was configured incorrectly.
