@@ -742,3 +742,7 @@ If caregivers can export an appeal summary, keep it limited to coarse milestones
 ### Age-band transitions
 
 When a child moves into a new activity age band, ask an authorized caregiver to confirm the change before adapting recommendations. Store only the minimum age-band state needed for planning, avoid exposing or inferring an exact birth date, preserve existing household permissions, and make the transition reversible if the profile was configured incorrectly.
+
+### Lock-screen notification privacy
+
+Keep push and lock-screen previews generic when they relate to a child profile, household routine, appeal, or saved activity. Reveal details only after the authorized caregiver opens the app, respect device-level preview settings, avoid names and sensitive context in notification payloads, and provide a clear option to disable these notifications.
