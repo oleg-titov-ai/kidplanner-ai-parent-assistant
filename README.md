@@ -758,3 +758,7 @@ Require an explicit caregiver action before copying or sharing generated activit
 ### Voice assistants and shortcuts
 
 Voice assistants, shortcuts, and system search should expose only generic actions until an authorized caregiver unlocks the app. Do not place child names, household routines, generated stories, appeal details, or access tokens in invocation phrases, suggestions, spoken confirmations, or shortcut metadata; provide an option to disable integrations.
+
+### Widget and Live Activity privacy
+
+Home-screen widgets, lock-screen widgets, and Live Activities should display only generic planning status unless an authorized caregiver explicitly enables richer previews. Omit child names, household routines, generated content, appeal details, and deep-link tokens; refresh safely after logout and offer a clear way to disable each surface.
