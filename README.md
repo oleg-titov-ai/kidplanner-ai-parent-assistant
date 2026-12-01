@@ -750,3 +750,7 @@ Keep push and lock-screen previews generic when they relate to a child profile, 
 ### App-switcher snapshot privacy
 
 Mask child names, household routines, appeal details, and generated activity content before the app enters the background or appears in the system app switcher. Restore the normal view only after the authorized session is active, avoid writing the snapshot to analytics or logs, and keep the protection effective during interrupted sign-in and device rotation.
+
+### Clipboard and share-sheet privacy
+
+Require an explicit caregiver action before copying or sharing generated activities, routines, or appeal summaries. Share only the selected redacted content, clear temporary clipboard data when the platform supports it, omit child and household identifiers, and never expose hidden notes or authorization tokens through previews or share extensions.
