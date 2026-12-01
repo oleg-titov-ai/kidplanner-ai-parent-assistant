@@ -746,3 +746,7 @@ When a child moves into a new activity age band, ask an authorized caregiver to 
 ### Lock-screen notification privacy
 
 Keep push and lock-screen previews generic when they relate to a child profile, household routine, appeal, or saved activity. Reveal details only after the authorized caregiver opens the app, respect device-level preview settings, avoid names and sensitive context in notification payloads, and provide a clear option to disable these notifications.
+
+### App-switcher snapshot privacy
+
+Mask child names, household routines, appeal details, and generated activity content before the app enters the background or appears in the system app switcher. Restore the normal view only after the authorized session is active, avoid writing the snapshot to analytics or logs, and keep the protection effective during interrupted sign-in and device rotation.
