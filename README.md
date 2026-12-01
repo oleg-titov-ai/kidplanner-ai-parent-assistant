@@ -762,3 +762,7 @@ Voice assistants, shortcuts, and system search should expose only generic action
 ### Widget and Live Activity privacy
 
 Home-screen widgets, lock-screen widgets, and Live Activities should display only generic planning status unless an authorized caregiver explicitly enables richer previews. Omit child names, household routines, generated content, appeal details, and deep-link tokens; refresh safely after logout and offer a clear way to disable each surface.
+
+### Deep-link authorization
+
+Validate every universal link, notification link, and custom URL against an allowlist before navigation. Require the active caregiver session again for child profiles, household settings, exports, or appeals; ignore unrecognized parameters, avoid placing sensitive data in URLs, and never let a link switch household context silently.
