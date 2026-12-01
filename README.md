@@ -754,3 +754,7 @@ Mask child names, household routines, appeal details, and generated activity con
 ### Clipboard and share-sheet privacy
 
 Require an explicit caregiver action before copying or sharing generated activities, routines, or appeal summaries. Share only the selected redacted content, clear temporary clipboard data when the platform supports it, omit child and household identifiers, and never expose hidden notes or authorization tokens through previews or share extensions.
+
+### Voice assistants and shortcuts
+
+Voice assistants, shortcuts, and system search should expose only generic actions until an authorized caregiver unlocks the app. Do not place child names, household routines, generated stories, appeal details, or access tokens in invocation phrases, suggestions, spoken confirmations, or shortcut metadata; provide an option to disable integrations.
