@@ -774,3 +774,7 @@ Exclude short-lived exports, cached appeal evidence, session tokens, notificatio
 ### Background-refresh privacy
 
 Background refresh and silent notifications should fetch only the minimum generic state needed to schedule authorized updates. Do not generate child-specific content, download appeal evidence, switch household context, or place sensitive fields in background payloads; cancel pending work after logout, permission loss, or profile removal.
+
+### External input and dictation privacy
+
+When external keyboards, dictation, speech recognition, or input-method extensions are active, keep child and household fields protected by normal authorization and redaction rules. Do not copy sensitive text into suggestions, telemetry, or reusable transcripts, and provide clear feedback before any microphone-backed input begins.
