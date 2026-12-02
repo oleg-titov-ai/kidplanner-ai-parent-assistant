@@ -782,3 +782,7 @@ When external keyboards, dictation, speech recognition, or input-method extensio
 ## Privacy check — print workflow
 
 Print only content the authorized user explicitly selects after applying the same child-data redaction rules used for export. Exclude hidden notes, internal safety metadata, and unrelated household details; explain when the operating-system print service receives the document, and remove app-owned preview and spool files after completion, cancellation, timeout, or failure.
+
+## Privacy check — screen capture and recording
+
+When the operating system reports an active screenshot or screen-recording session, protect child names, schedules, location details, private notes, and safety-review content using the platform's supported obscuring controls. Do not attempt to bypass system capture indicators, clearly explain any hidden fields, restore the view after capture ends, and record no captured pixels or capture-session identifiers.
