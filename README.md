@@ -770,3 +770,7 @@ Validate every universal link, notification link, and custom URL against an allo
 ### Device-backup privacy
 
 Exclude short-lived exports, cached appeal evidence, session tokens, notification payloads, and temporary generated content from device backups. Encrypt any necessary persisted preferences, restore them only into an authorized caregiver session, and clear obsolete local data after logout, profile removal, or household transfer.
+
+### Background-refresh privacy
+
+Background refresh and silent notifications should fetch only the minimum generic state needed to schedule authorized updates. Do not generate child-specific content, download appeal evidence, switch household context, or place sensitive fields in background payloads; cancel pending work after logout, permission loss, or profile removal.
