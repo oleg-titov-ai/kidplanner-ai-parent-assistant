@@ -778,3 +778,7 @@ Background refresh and silent notifications should fetch only the minimum generi
 ### External input and dictation privacy
 
 When external keyboards, dictation, speech recognition, or input-method extensions are active, keep child and household fields protected by normal authorization and redaction rules. Do not copy sensitive text into suggestions, telemetry, or reusable transcripts, and provide clear feedback before any microphone-backed input begins.
+
+## Privacy check — print workflow
+
+Print only content the authorized user explicitly selects after applying the same child-data redaction rules used for export. Exclude hidden notes, internal safety metadata, and unrelated household details; explain when the operating-system print service receives the document, and remove app-owned preview and spool files after completion, cancellation, timeout, or failure.
