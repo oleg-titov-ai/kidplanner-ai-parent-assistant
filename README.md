@@ -766,3 +766,7 @@ Home-screen widgets, lock-screen widgets, and Live Activities should display onl
 ### Deep-link authorization
 
 Validate every universal link, notification link, and custom URL against an allowlist before navigation. Require the active caregiver session again for child profiles, household settings, exports, or appeals; ignore unrecognized parameters, avoid placing sensitive data in URLs, and never let a link switch household context silently.
+
+### Device-backup privacy
+
+Exclude short-lived exports, cached appeal evidence, session tokens, notification payloads, and temporary generated content from device backups. Encrypt any necessary persisted preferences, restore them only into an authorized caregiver session, and clear obsolete local data after logout, profile removal, or household transfer.
