@@ -794,3 +794,7 @@ Request only the photos or videos a parent explicitly selects through the operat
 ## Privacy check — calendar access
 
 Request calendar permission only when a parent explicitly chooses to add or review an activity, and prefer event-scoped write access where the platform supports it. Show the exact title, time, notes, and reminder before saving; do not read unrelated calendars, infer household routines, or include child details by default, and remove app-owned draft data after cancellation or failure.
+
+## Privacy check — contacts access
+
+Request contact access only after a parent explicitly chooses a contact-based action, and prefer the operating system's single-contact picker over broad address-book permission. Show which name or delivery field will be used, do not import unrelated contacts or infer family relationships, avoid adding child notes to contact records, and remove app-owned contact drafts after cancellation, timeout, or failure.
