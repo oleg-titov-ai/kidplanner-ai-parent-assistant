@@ -786,3 +786,7 @@ Print only content the authorized user explicitly selects after applying the sam
 ## Privacy check — screen capture and recording
 
 When the operating system reports an active screenshot or screen-recording session, protect child names, schedules, location details, private notes, and safety-review content using the platform's supported obscuring controls. Do not attempt to bypass system capture indicators, clearly explain any hidden fields, restore the view after capture ends, and record no captured pixels or capture-session identifiers.
+
+## Privacy check — system photo picker
+
+Request only the photos or videos a parent explicitly selects through the operating-system picker, without broad library access when limited selection is available. Apply child-data redaction before analysis or export, strip unnecessary location and device metadata, avoid retaining picker thumbnails or rejected items, and remove app-owned temporary copies after completion, cancellation, timeout, or failure.
