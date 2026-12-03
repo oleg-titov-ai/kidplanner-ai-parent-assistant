@@ -790,3 +790,7 @@ When the operating system reports an active screenshot or screen-recording sessi
 ## Privacy check — system photo picker
 
 Request only the photos or videos a parent explicitly selects through the operating-system picker, without broad library access when limited selection is available. Apply child-data redaction before analysis or export, strip unnecessary location and device metadata, avoid retaining picker thumbnails or rejected items, and remove app-owned temporary copies after completion, cancellation, timeout, or failure.
+
+## Privacy check — calendar access
+
+Request calendar permission only when a parent explicitly chooses to add or review an activity, and prefer event-scoped write access where the platform supports it. Show the exact title, time, notes, and reminder before saving; do not read unrelated calendars, infer household routines, or include child details by default, and remove app-owned draft data after cancellation or failure.
