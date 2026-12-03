@@ -798,3 +798,7 @@ Request calendar permission only when a parent explicitly chooses to add or revi
 ## Privacy check — contacts access
 
 Request contact access only after a parent explicitly chooses a contact-based action, and prefer the operating system's single-contact picker over broad address-book permission. Show which name or delivery field will be used, do not import unrelated contacts or infer family relationships, avoid adding child notes to contact records, and remove app-owned contact drafts after cancellation, timeout, or failure.
+
+## Privacy check — nearby-device permissions
+
+Do not request Bluetooth or nearby-device access unless a parent explicitly starts a reviewed accessory feature that requires it. Explain the immediate purpose before the system prompt, avoid background scanning and device-name collection, keep child profiles and activity history independent of discovered hardware, and clear app-owned discovery state after completion, cancellation, timeout, permission denial, or disconnect.
