@@ -802,3 +802,7 @@ Request contact access only after a parent explicitly chooses a contact-based ac
 ## Privacy check — nearby-device permissions
 
 Do not request Bluetooth or nearby-device access unless a parent explicitly starts a reviewed accessory feature that requires it. Explain the immediate purpose before the system prompt, avoid background scanning and device-name collection, keep child profiles and activity history independent of discovered hardware, and clear app-owned discovery state after completion, cancellation, timeout, permission denial, or disconnect.
+
+## Privacy check — reminder permissions
+
+Request reminder access only after a parent explicitly chooses to create or manage a reminder, and prefer item-scoped write access where supported. Show the exact title, date, notes, recurrence, and notification behavior before saving; omit child names and private context by default, do not read unrelated lists, and remove app-owned drafts after cancellation, denial, timeout, or failure.
