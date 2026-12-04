@@ -806,3 +806,7 @@ Do not request Bluetooth or nearby-device access unless a parent explicitly star
 ## Privacy check — reminder permissions
 
 Request reminder access only after a parent explicitly chooses to create or manage a reminder, and prefer item-scoped write access where supported. Show the exact title, date, notes, recurrence, and notification behavior before saving; omit child names and private context by default, do not read unrelated lists, and remove app-owned drafts after cancellation, denial, timeout, or failure.
+
+## Privacy check — motion and fitness access
+
+Do not request motion or fitness sensor access unless a parent explicitly starts a reviewed activity feature that requires it. Explain the immediate purpose before the system prompt, prefer an on-device derived result over raw samples, keep child profiles independent of sensor history, and clear app-owned motion data after completion, cancellation, timeout, permission denial, or feature disablement.
