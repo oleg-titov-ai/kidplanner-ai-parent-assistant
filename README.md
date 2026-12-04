@@ -814,3 +814,7 @@ Do not request motion or fitness sensor access unless a parent explicitly starts
 ## Privacy check — camera access
 
 Request camera permission only after a parent explicitly starts a reviewed capture feature, and keep the preview local until the user confirms a specific image. Do not record in the background, retain rejected frames, infer identity, or include location and device metadata by default; apply child-data redaction before analysis or export and remove app-owned temporary files after completion, cancellation, timeout, or denial.
+
+## Privacy check — health-data access
+
+Do not request Health data access unless a parent explicitly starts a reviewed wellness feature whose purpose cannot be met with manual input. Request only the minimum read or write types for that action, keep child profiles and activity suggestions independent of unrelated records, never infer diagnoses or family relationships, and remove app-owned health drafts after completion, cancellation, denial, timeout, or feature disablement.
