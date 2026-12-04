@@ -810,3 +810,7 @@ Request reminder access only after a parent explicitly chooses to create or mana
 ## Privacy check — motion and fitness access
 
 Do not request motion or fitness sensor access unless a parent explicitly starts a reviewed activity feature that requires it. Explain the immediate purpose before the system prompt, prefer an on-device derived result over raw samples, keep child profiles independent of sensor history, and clear app-owned motion data after completion, cancellation, timeout, permission denial, or feature disablement.
+
+## Privacy check — camera access
+
+Request camera permission only after a parent explicitly starts a reviewed capture feature, and keep the preview local until the user confirms a specific image. Do not record in the background, retain rejected frames, infer identity, or include location and device metadata by default; apply child-data redaction before analysis or export and remove app-owned temporary files after completion, cancellation, timeout, or denial.
