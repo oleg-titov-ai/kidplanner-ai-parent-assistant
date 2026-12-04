@@ -818,3 +818,7 @@ Request camera permission only after a parent explicitly starts a reviewed captu
 ## Privacy check — health-data access
 
 Do not request Health data access unless a parent explicitly starts a reviewed wellness feature whose purpose cannot be met with manual input. Request only the minimum read or write types for that action, keep child profiles and activity suggestions independent of unrelated records, never infer diagnoses or family relationships, and remove app-owned health drafts after completion, cancellation, denial, timeout, or feature disablement.
+
+## Privacy check — local-network access
+
+Do not request local-network permission unless a parent explicitly starts a reviewed device-discovery or sharing feature that requires it. Explain the immediate purpose before the system prompt, limit discovery to the selected protocol and session, keep child profiles independent of host information, and clear app-owned addresses, service names, and discovery state after completion, cancellation, denial, timeout, or disconnect.
