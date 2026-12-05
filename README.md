@@ -826,3 +826,7 @@ Do not request local-network permission unless a parent explicitly starts a revi
 ## Privacy check — media-library writes
 
 Write an image or video to the system media library only after a parent explicitly confirms the exact redacted artifact and destination action. Request add-only permission where supported, omit child names, location, device, and hidden safety metadata by default, avoid scanning unrelated library items, and remove app-owned export files after success, cancellation, denial, timeout, or failure.
+
+## Home data permission boundary
+
+Core planning features must not request Home data or HomeKit access. Any future smart-home integration should be a separate, explicit opt-in with narrowly scoped permissions, a clear revocation path, and no inference about household membership, occupancy, or routines. Declining or revoking access must leave schedules, reminders, and existing family data fully usable.
