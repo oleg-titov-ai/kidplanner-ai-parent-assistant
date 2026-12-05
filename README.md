@@ -838,3 +838,7 @@ Core planning features must not require access to a user's Focus status or infer
 ## Screen Time permission boundary
 
 Core planning features must not request Family Controls, Screen Time, or Managed Settings authorization. Any future parental-control integration should be a separate explicit opt-in, explain exactly which apps or schedules it can manage, and provide immediate revocation without deleting family plans. Declining access must leave ideas, routines, reminders, and existing child profiles fully usable.
+
+## Bluetooth permission boundary
+
+Core planning, stories, reminders, and activity ideas must not request Bluetooth access or scan for nearby devices. Any future accessory integration should be separately opt-in, explain the device data used, stop discovery when disabled, and avoid using proximity to infer attendance or household routines. Denying or revoking access must leave all existing family plans fully usable.
