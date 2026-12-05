@@ -822,3 +822,7 @@ Do not request Health data access unless a parent explicitly starts a reviewed w
 ## Privacy check — local-network access
 
 Do not request local-network permission unless a parent explicitly starts a reviewed device-discovery or sharing feature that requires it. Explain the immediate purpose before the system prompt, limit discovery to the selected protocol and session, keep child profiles independent of host information, and clear app-owned addresses, service names, and discovery state after completion, cancellation, denial, timeout, or disconnect.
+
+## Privacy check — media-library writes
+
+Write an image or video to the system media library only after a parent explicitly confirms the exact redacted artifact and destination action. Request add-only permission where supported, omit child names, location, device, and hidden safety metadata by default, avoid scanning unrelated library items, and remove app-owned export files after success, cancellation, denial, timeout, or failure.
