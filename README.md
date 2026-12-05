@@ -830,3 +830,7 @@ Write an image or video to the system media library only after a parent explicit
 ## Home data permission boundary
 
 Core planning features must not request Home data or HomeKit access. Any future smart-home integration should be a separate, explicit opt-in with narrowly scoped permissions, a clear revocation path, and no inference about household membership, occupancy, or routines. Declining or revoking access must leave schedules, reminders, and existing family data fully usable.
+
+## Focus status boundary
+
+Core planning features must not require access to a user's Focus status or infer family availability from Do Not Disturb behavior. Notifications should respect operating-system delivery controls while schedules and reminders remain usable when Focus sharing is unavailable or disabled. Any future Focus-aware feature should be explicit, optional, reversible, and avoid storing historical Focus patterns.
