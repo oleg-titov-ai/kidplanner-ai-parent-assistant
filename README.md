@@ -834,3 +834,7 @@ Core planning features must not request Home data or HomeKit access. Any future 
 ## Focus status boundary
 
 Core planning features must not require access to a user's Focus status or infer family availability from Do Not Disturb behavior. Notifications should respect operating-system delivery controls while schedules and reminders remain usable when Focus sharing is unavailable or disabled. Any future Focus-aware feature should be explicit, optional, reversible, and avoid storing historical Focus patterns.
+
+## Screen Time permission boundary
+
+Core planning features must not request Family Controls, Screen Time, or Managed Settings authorization. Any future parental-control integration should be a separate explicit opt-in, explain exactly which apps or schedules it can manage, and provide immediate revocation without deleting family plans. Declining access must leave ideas, routines, reminders, and existing child profiles fully usable.
