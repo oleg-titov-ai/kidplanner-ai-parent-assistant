@@ -846,3 +846,7 @@ Core planning, stories, reminders, and activity ideas must not request Bluetooth
 ## Tracking authorization boundary
 
 Core planning, stories, reminders, and activity ideas must not depend on App Tracking Transparency authorization or access an advertising identifier. Analytics should remain first-party, minimal, and disconnected from cross-app profiling, especially for child-related activity. Declining tracking must not reduce functionality, and any future advertising integration should require a separate privacy review and age-appropriate consent design.
+
+## Critical Alerts boundary
+
+Core reminders must not request Critical Alerts entitlement or bypass Focus and mute settings. If a future safety-specific feature has a legitimate need, it should undergo a separate product and privacy review, require explicit opt-in, use narrowly defined event types, and provide immediate revocation. Ordinary activities, stories, schedules, and parenting reminders must continue using standard notification delivery.
