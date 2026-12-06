@@ -842,3 +842,7 @@ Core planning features must not request Family Controls, Screen Time, or Managed
 ## Bluetooth permission boundary
 
 Core planning, stories, reminders, and activity ideas must not request Bluetooth access or scan for nearby devices. Any future accessory integration should be separately opt-in, explain the device data used, stop discovery when disabled, and avoid using proximity to infer attendance or household routines. Denying or revoking access must leave all existing family plans fully usable.
+
+## Tracking authorization boundary
+
+Core planning, stories, reminders, and activity ideas must not depend on App Tracking Transparency authorization or access an advertising identifier. Analytics should remain first-party, minimal, and disconnected from cross-app profiling, especially for child-related activity. Declining tracking must not reduce functionality, and any future advertising integration should require a separate privacy review and age-appropriate consent design.
