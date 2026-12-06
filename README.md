@@ -858,3 +858,7 @@ Core planning, stories, reminders, and activity ideas must not request Nearby In
 ## Biometric authentication boundary
 
 Core planning, stories, reminders, and activity ideas must not require Face ID, Touch ID, or other biometric enrollment. A future optional profile lock should use the operating system's authentication result without reading or storing biometric templates, provide a device-passcode fallback, and explain recovery behavior. Disabling biometrics must not delete family plans or expose child-related data.
+
+## NFC permission boundary
+
+Core planning, stories, reminders, and activity ideas must not request NFC access or start Core NFC scanning sessions. Any future tag-based activity feature should be separately opt-in, explain the tag data used, stop scanning immediately after the user action, and avoid using tag identifiers to track children or household routines. Denying or revoking access must leave all existing family plans fully usable.
