@@ -850,3 +850,7 @@ Core planning, stories, reminders, and activity ideas must not depend on App Tra
 ## Critical Alerts boundary
 
 Core reminders must not request Critical Alerts entitlement or bypass Focus and mute settings. If a future safety-specific feature has a legitimate need, it should undergo a separate product and privacy review, require explicit opt-in, use narrowly defined event types, and provide immediate revocation. Ordinary activities, stories, schedules, and parenting reminders must continue using standard notification delivery.
+
+## Nearby Interaction boundary
+
+Core planning, stories, reminders, and activity ideas must not request Nearby Interaction access or use Ultra Wideband ranging. Any future accessory feature should be separately opt-in, explain what proximity data is processed, stop ranging when disabled, and avoid inferring attendance, room presence, or household routines. Denying or revoking access must leave all existing family plans fully usable.
