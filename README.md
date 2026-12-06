@@ -854,3 +854,7 @@ Core reminders must not request Critical Alerts entitlement or bypass Focus and 
 ## Nearby Interaction boundary
 
 Core planning, stories, reminders, and activity ideas must not request Nearby Interaction access or use Ultra Wideband ranging. Any future accessory feature should be separately opt-in, explain what proximity data is processed, stop ranging when disabled, and avoid inferring attendance, room presence, or household routines. Denying or revoking access must leave all existing family plans fully usable.
+
+## Biometric authentication boundary
+
+Core planning, stories, reminders, and activity ideas must not require Face ID, Touch ID, or other biometric enrollment. A future optional profile lock should use the operating system's authentication result without reading or storing biometric templates, provide a device-passcode fallback, and explain recovery behavior. Disabling biometrics must not delete family plans or expose child-related data.
