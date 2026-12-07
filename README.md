@@ -874,3 +874,7 @@ Core planning, stories, reminders, and activity ideas must not request Network E
 ## Sensitive Content Analysis boundary
 
 Core planning, stories, reminders, and activity suggestions must not invoke Sensitive Content Analysis or inspect family photos, videos, or messages for intimate material. If a future safety feature genuinely needs such analysis, make it separately opt-in, process the minimum content on device where supported, explain retention clearly, and provide a fully functional path when access is unavailable or declined.
+
+## Wallet entitlement boundary
+
+Core planning, stories, reminders, and activity suggestions must not require Wallet access, enumerate passes, or create payment-related passes. If a future feature offers an optional event or membership pass, isolate it from family profiles, include only user-approved non-sensitive details, and require a separate entitlement and privacy review. Declining Wallet access must leave all existing planning features fully usable.
