@@ -866,3 +866,7 @@ Core planning, stories, reminders, and activity ideas must not request NFC acces
 ## Contacts permission boundary
 
 Core planning, stories, reminders, and activity ideas must not request Contacts access or read the device address book. A future family-invite feature should prefer a user-initiated system picker, process only the selected recipient, and avoid retaining unrelated names, numbers, email addresses, or relationship metadata. Denying or revoking access must leave all existing family plans fully usable.
+
+## Network Extension boundary
+
+Core planning, stories, reminders, and activity ideas must not request Network Extension privileges, install VPN configurations, or inspect device traffic. Any future connectivity feature should use ordinary outbound HTTPS and require a separate security and privacy review before introducing packet-tunnel or content-filter capabilities. Declining such access must leave all existing family plans fully usable.
