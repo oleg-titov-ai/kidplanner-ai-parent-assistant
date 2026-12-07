@@ -870,3 +870,7 @@ Core planning, stories, reminders, and activity ideas must not request Contacts 
 ## Network Extension boundary
 
 Core planning, stories, reminders, and activity ideas must not request Network Extension privileges, install VPN configurations, or inspect device traffic. Any future connectivity feature should use ordinary outbound HTTPS and require a separate security and privacy review before introducing packet-tunnel or content-filter capabilities. Declining such access must leave all existing family plans fully usable.
+
+## Sensitive Content Analysis boundary
+
+Core planning, stories, reminders, and activity suggestions must not invoke Sensitive Content Analysis or inspect family photos, videos, or messages for intimate material. If a future safety feature genuinely needs such analysis, make it separately opt-in, process the minimum content on device where supported, explain retention clearly, and provide a fully functional path when access is unavailable or declined.
