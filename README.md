@@ -862,3 +862,7 @@ Core planning, stories, reminders, and activity ideas must not require Face ID, 
 ## NFC permission boundary
 
 Core planning, stories, reminders, and activity ideas must not request NFC access or start Core NFC scanning sessions. Any future tag-based activity feature should be separately opt-in, explain the tag data used, stop scanning immediately after the user action, and avoid using tag identifiers to track children or household routines. Denying or revoking access must leave all existing family plans fully usable.
+
+## Contacts permission boundary
+
+Core planning, stories, reminders, and activity ideas must not request Contacts access or read the device address book. A future family-invite feature should prefer a user-initiated system picker, process only the selected recipient, and avoid retaining unrelated names, numbers, email addresses, or relationship metadata. Denying or revoking access must leave all existing family plans fully usable.
