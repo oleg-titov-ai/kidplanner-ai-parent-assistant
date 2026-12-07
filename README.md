@@ -878,3 +878,7 @@ Core planning, stories, reminders, and activity suggestions must not invoke Sens
 ## Wallet entitlement boundary
 
 Core planning, stories, reminders, and activity suggestions must not require Wallet access, enumerate passes, or create payment-related passes. If a future feature offers an optional event or membership pass, isolate it from family profiles, include only user-approved non-sensitive details, and require a separate entitlement and privacy review. Declining Wallet access must leave all existing planning features fully usable.
+
+## CarPlay boundary
+
+Core planning, stories, reminders, and activity suggestions must not require CarPlay access or present interaction-heavy experiences while driving. Any future in-car feature should be separately reviewed, limited to brief audio-first actions, avoid displaying family details, and respect platform driving-safety constraints. Declining or lacking CarPlay access must leave all existing planning features fully usable.
