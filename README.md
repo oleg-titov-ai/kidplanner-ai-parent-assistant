@@ -890,3 +890,7 @@ Core planning, stories, reminders, and activity suggestions must remain fully us
 ## Health Records boundary
 
 Core planning, stories, reminders, and activity suggestions must not request access to clinical Health Records or use diagnoses, medications, or test results to personalize content. Any future health-related integration requires a separate privacy, safety, and regulatory review, explicit user initiation, strict data minimization, and a non-medical fallback. Declining access must leave all existing family planning features fully usable.
+
+## Matter accessory boundary
+
+Core planning, stories, reminders, and activity suggestions must not discover, commission, or control Matter accessories. Any future smart-home activity should be a separately reviewed opt-in integration with explicit household approval, narrow device scope, local-first processing where practical, and a clear disconnect path. Declining accessory access must leave all family plans and suggestions fully usable.
