@@ -894,3 +894,7 @@ Core planning, stories, reminders, and activity suggestions must not request acc
 ## Matter accessory boundary
 
 Core planning, stories, reminders, and activity suggestions must not discover, commission, or control Matter accessories. Any future smart-home activity should be a separately reviewed opt-in integration with explicit household approval, narrow device scope, local-first processing where practical, and a clear disconnect path. Declining accessory access must leave all family plans and suggestions fully usable.
+
+## Multicast networking boundary
+
+Core planning, stories, reminders, and activity suggestions must not require multicast entitlements, advertise local services, or discover nearby devices. Synchronization and updates should use ordinary authenticated connections without scanning the household network. If a future companion-device feature needs multicast, make it separately opt-in, minimize retained topology, and ensure denial leaves all family planning features fully usable.
