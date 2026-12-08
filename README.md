@@ -882,3 +882,7 @@ Core planning, stories, reminders, and activity suggestions must not require Wal
 ## CarPlay boundary
 
 Core planning, stories, reminders, and activity suggestions must not require CarPlay access or present interaction-heavy experiences while driving. Any future in-car feature should be separately reviewed, limited to brief audio-first actions, avoid displaying family details, and respect platform driving-safety constraints. Declining or lacking CarPlay access must leave all existing planning features fully usable.
+
+## App Intents boundary
+
+Core planning, stories, reminders, and activity suggestions must remain fully usable without App Intents, Shortcuts, or voice-trigger integrations. Any future intent should expose only a narrow, user-invoked action, avoid returning private family details in system surfaces, confirm destructive changes, and use neutral placeholders in examples. Disabling the integration or removing donated shortcuts must not delete plans or change family profiles.
