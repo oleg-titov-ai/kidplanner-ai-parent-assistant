@@ -886,3 +886,7 @@ Core planning, stories, reminders, and activity suggestions must not require Car
 ## App Intents boundary
 
 Core planning, stories, reminders, and activity suggestions must remain fully usable without App Intents, Shortcuts, or voice-trigger integrations. Any future intent should expose only a narrow, user-invoked action, avoid returning private family details in system surfaces, confirm destructive changes, and use neutral placeholders in examples. Disabling the integration or removing donated shortcuts must not delete plans or change family profiles.
+
+## Health Records boundary
+
+Core planning, stories, reminders, and activity suggestions must not request access to clinical Health Records or use diagnoses, medications, or test results to personalize content. Any future health-related integration requires a separate privacy, safety, and regulatory review, explicit user initiation, strict data minimization, and a non-medical fallback. Declining access must leave all existing family planning features fully usable.
