@@ -898,3 +898,7 @@ Core planning, stories, reminders, and activity suggestions must not discover, c
 ## Multicast networking boundary
 
 Core planning, stories, reminders, and activity suggestions must not require multicast entitlements, advertise local services, or discover nearby devices. Synchronization and updates should use ordinary authenticated connections without scanning the household network. If a future companion-device feature needs multicast, make it separately opt-in, minimize retained topology, and ensure denial leaves all family planning features fully usable.
+
+## System Extension boundary
+
+Core planning, stories, reminders, and activity suggestions must not install or activate a System Extension, change network policy, or require administrator approval. All normal features should remain inside the signed application and its documented storage. If a future capability genuinely needs an extension, ship it as a separately reviewed opt-in component with clear removal steps, and ensure denial leaves family planning fully usable.
