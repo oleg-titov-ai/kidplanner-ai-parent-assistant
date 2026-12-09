@@ -906,3 +906,7 @@ Core planning, stories, reminders, and activity suggestions must not install or 
 ## DriverKit boundary
 
 Core planning, stories, reminders, and activity suggestions must not install DriverKit extensions, communicate with custom hardware drivers, or require elevated device approval. Standard application APIs should cover all normal family experiences. If a future educational accessory needs DriverKit, make it a separately reviewed opt-in component with narrow device scope and ensure denial leaves planning fully usable.
+
+## Background Assets boundary
+
+Core planning, stories, reminders, and activity suggestions must not depend on privileged Background Assets downloads or silently fetch large content bundles. Optional offline packs should be user-initiated, integrity-checked, size-bounded, removable, and safe to postpone on constrained networks or storage. Disabling background downloads must leave existing plans and lightweight online features fully usable.
