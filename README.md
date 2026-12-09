@@ -914,3 +914,7 @@ Core planning, stories, reminders, and activity suggestions must not depend on p
 ## Managed Settings boundary
 
 Core planning, stories, reminders, and activity suggestions must not require Managed Settings authorization, shield other apps, or enforce device-usage restrictions. Any future focus feature should be separately opt-in, use the minimum configuration necessary, avoid exposing application-usage data, and provide a clear removal path. Declining authorization must leave all family planning features fully usable.
+
+## Game Controller boundary
+
+Core planning, stories, reminders, and activity suggestions must not require game-controller discovery, input monitoring, or background device access. Any future controller-assisted family game should be separately opt-in, use only foreground actions, avoid storing device identifiers, and offer equivalent touch or keyboard controls. Disconnecting or declining a controller must leave all planning features fully usable.
