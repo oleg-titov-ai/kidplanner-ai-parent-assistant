@@ -910,3 +910,7 @@ Core planning, stories, reminders, and activity suggestions must not install Dri
 ## Background Assets boundary
 
 Core planning, stories, reminders, and activity suggestions must not depend on privileged Background Assets downloads or silently fetch large content bundles. Optional offline packs should be user-initiated, integrity-checked, size-bounded, removable, and safe to postpone on constrained networks or storage. Disabling background downloads must leave existing plans and lightweight online features fully usable.
+
+## Managed Settings boundary
+
+Core planning, stories, reminders, and activity suggestions must not require Managed Settings authorization, shield other apps, or enforce device-usage restrictions. Any future focus feature should be separately opt-in, use the minimum configuration necessary, avoid exposing application-usage data, and provide a clear removal path. Declining authorization must leave all family planning features fully usable.
