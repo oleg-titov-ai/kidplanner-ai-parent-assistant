@@ -902,3 +902,7 @@ Core planning, stories, reminders, and activity suggestions must not require mul
 ## System Extension boundary
 
 Core planning, stories, reminders, and activity suggestions must not install or activate a System Extension, change network policy, or require administrator approval. All normal features should remain inside the signed application and its documented storage. If a future capability genuinely needs an extension, ship it as a separately reviewed opt-in component with clear removal steps, and ensure denial leaves family planning fully usable.
+
+## DriverKit boundary
+
+Core planning, stories, reminders, and activity suggestions must not install DriverKit extensions, communicate with custom hardware drivers, or require elevated device approval. Standard application APIs should cover all normal family experiences. If a future educational accessory needs DriverKit, make it a separately reviewed opt-in component with narrow device scope and ensure denial leaves planning fully usable.
