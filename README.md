@@ -934,3 +934,7 @@ Core planning features must not upload family text to a speech provider automati
 ## Haptic-feedback boundary
 
 Use haptic feedback only for a parent-visible action that has an immediate, documented result, and provide a setting to disable it. Do not encode child status, private reminders, urgency, or behavioral judgments into vibration patterns, and avoid repeated feedback during retries, background work, or notification delivery. Disabling haptics must not change planning, tips, schedules, or stored family data.
+
+## Translation-service boundary
+
+Core planning must not send family notes or child-related text to a translation provider automatically. If translation is added, require a parent-selected passage and target language, prefer on-device processing, disclose any network service before use, and transmit only the confirmed text without profile metadata. Cancellation, offline use, denial, or provider failure must preserve the original text and leave schedules, tips, and existing family data fully usable.
