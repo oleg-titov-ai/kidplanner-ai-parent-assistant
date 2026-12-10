@@ -918,3 +918,7 @@ Core planning, stories, reminders, and activity suggestions must not require Man
 ## Game Controller boundary
 
 Core planning, stories, reminders, and activity suggestions must not require game-controller discovery, input monitoring, or background device access. Any future controller-assisted family game should be separately opt-in, use only foreground actions, avoid storing device identifiers, and offer equivalent touch or keyboard controls. Disconnecting or declining a controller must leave all planning features fully usable.
+
+## External Accessory boundary
+
+Core planning, stories, reminders, and activity suggestions must not require External Accessory sessions, enumerate proprietary devices, or retain accessory identifiers. Standard application APIs should cover normal family experiences. If a future educational accessory is supported, make it separately opt-in, restrict communication to a user-selected device, and ensure disconnecting or declining access leaves planning fully usable.
