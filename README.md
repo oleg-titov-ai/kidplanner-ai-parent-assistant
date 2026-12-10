@@ -926,3 +926,7 @@ Core planning, stories, reminders, and activity suggestions must not require Ext
 ## Music-library access boundary
 
 Core planning and parenting features must not request access to the device music library. A future lullaby or audio-playlist feature should be a separate parent-initiated opt-in that reads only the selected items, avoids child-profile linkage and listening-history inference, and stores no catalog identifiers after the action completes. Denial or revocation must leave schedules, reminders, tips, and existing family data fully usable.
+
+## Speech-synthesis boundary
+
+Core planning features must not upload family text to a speech provider automatically. If spoken tips or stories are added, require a parent-initiated action, prefer on-device synthesis, show when a network service is involved, and send only the confirmed text without child-profile metadata. Cancellation, denial, offline use, or provider failure must leave the original text available and must not retain audio, voice choices, or synthesis requests beyond the active task.
