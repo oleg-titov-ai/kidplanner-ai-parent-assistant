@@ -922,3 +922,7 @@ Core planning, stories, reminders, and activity suggestions must not require gam
 ## External Accessory boundary
 
 Core planning, stories, reminders, and activity suggestions must not require External Accessory sessions, enumerate proprietary devices, or retain accessory identifiers. Standard application APIs should cover normal family experiences. If a future educational accessory is supported, make it separately opt-in, restrict communication to a user-selected device, and ensure disconnecting or declining access leaves planning fully usable.
+
+## Music-library access boundary
+
+Core planning and parenting features must not request access to the device music library. A future lullaby or audio-playlist feature should be a separate parent-initiated opt-in that reads only the selected items, avoids child-profile linkage and listening-history inference, and stores no catalog identifiers after the action completes. Denial or revocation must leave schedules, reminders, tips, and existing family data fully usable.
