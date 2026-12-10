@@ -930,3 +930,7 @@ Core planning and parenting features must not request access to the device music
 ## Speech-synthesis boundary
 
 Core planning features must not upload family text to a speech provider automatically. If spoken tips or stories are added, require a parent-initiated action, prefer on-device synthesis, show when a network service is involved, and send only the confirmed text without child-profile metadata. Cancellation, denial, offline use, or provider failure must leave the original text available and must not retain audio, voice choices, or synthesis requests beyond the active task.
+
+## Haptic-feedback boundary
+
+Use haptic feedback only for a parent-visible action that has an immediate, documented result, and provide a setting to disable it. Do not encode child status, private reminders, urgency, or behavioral judgments into vibration patterns, and avoid repeated feedback during retries, background work, or notification delivery. Disabling haptics must not change planning, tips, schedules, or stored family data.
