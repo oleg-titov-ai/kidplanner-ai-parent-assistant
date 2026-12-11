@@ -938,3 +938,7 @@ Use haptic feedback only for a parent-visible action that has an immediate, docu
 ## Translation-service boundary
 
 Core planning must not send family notes or child-related text to a translation provider automatically. If translation is added, require a parent-selected passage and target language, prefer on-device processing, disclose any network service before use, and transmit only the confirmed text without profile metadata. Cancellation, offline use, denial, or provider failure must preserve the original text and leave schedules, tips, and existing family data fully usable.
+
+## Voice Control compatibility
+
+Keep primary planning actions usable with macOS or iOS Voice Control by giving controls stable, visible labels and avoiding interactions that depend only on drag, hover, or precise timing. Spoken control labels must not reveal child names, private reminders, or family context on shared screens, and confirmation should precede destructive or externally shared actions. Voice Control use must not change stored plans, consent state, analytics, or access to non-voice workflows.
