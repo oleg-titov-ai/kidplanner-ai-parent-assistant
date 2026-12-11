@@ -946,3 +946,7 @@ Keep primary planning actions usable with macOS or iOS Voice Control by giving c
 ## Dynamic Type compatibility
 
 Keep planning screens usable at the largest supported text sizes without clipping child-safe guidance, hiding confirmation controls, or requiring horizontal scrolling. Layouts should reflow labels, dates, buttons, and error messages while preserving reading order and avoiding truncation of safety-critical actions. Text-size preferences must remain device-local and must not alter stored plans, child profiles, consent, analytics, or access to core features.
+
+## Reduce Motion compatibility
+
+Respect the system Reduce Motion preference by replacing nonessential trail, parallax, bounce, and large transition effects with immediate or gently faded state changes. Planning status, confirmations, errors, and safety guidance must remain equally understandable without animation, and no workflow should depend on motion timing. The preference should remain device-local and must not affect stored plans, child profiles, consent, analytics, or access to core features.
