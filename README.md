@@ -942,3 +942,7 @@ Core planning must not send family notes or child-related text to a translation 
 ## Voice Control compatibility
 
 Keep primary planning actions usable with macOS or iOS Voice Control by giving controls stable, visible labels and avoiding interactions that depend only on drag, hover, or precise timing. Spoken control labels must not reveal child names, private reminders, or family context on shared screens, and confirmation should precede destructive or externally shared actions. Voice Control use must not change stored plans, consent state, analytics, or access to non-voice workflows.
+
+## Dynamic Type compatibility
+
+Keep planning screens usable at the largest supported text sizes without clipping child-safe guidance, hiding confirmation controls, or requiring horizontal scrolling. Layouts should reflow labels, dates, buttons, and error messages while preserving reading order and avoiding truncation of safety-critical actions. Text-size preferences must remain device-local and must not alter stored plans, child profiles, consent, analytics, or access to core features.
