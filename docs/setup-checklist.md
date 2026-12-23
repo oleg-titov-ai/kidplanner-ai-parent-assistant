@@ -17,8 +17,8 @@ Use this checklist to deploy a demo or production version of KidPlanner.
 
 - [ ] Create PostgreSQL database.
 - [ ] Run `sql/001_schema.sql`.
-- [ ] Run `sql/002_demo_data.sql`.
-- [ ] Check demo user and tariff data.
+- [ ] Run `sql/002_demo_data.sql` only against an isolated demo database after the schema is initialized.
+- [ ] Check synthetic demo user and tariff data before enabling any test workflows.
 - [ ] Define and document a retention period for stored conversation history.
 - [ ] Verify stored conversation history can be deleted for a test user without affecting other records.
 - [ ] Verify demo data can be reset without affecting production records.
