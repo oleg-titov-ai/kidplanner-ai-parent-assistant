@@ -6,7 +6,7 @@ Use this note when preparing a public demo of the repository.
 
 - Show the parent-facing value clearly.
 - Explain the automation flow.
-- Keep payment and request-limit behavior understandable.
+- Use the [Telegram message examples](../bot/telegram-message-examples.md) to illustrate request limits and payment confirmation. Label payment examples as simulated; do not initiate real charges or reuse production family conversations for a demonstration.
 - Use demo values only.
 - Keep privacy notes visible.
 
