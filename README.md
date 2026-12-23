@@ -147,7 +147,7 @@ kidplanner-ai-parent-assistant/
 
 1. Create a Telegram bot.
 2. Create PostgreSQL database.
-3. Run SQL schema.
+3. Run [`sql/001_schema.sql`](sql/001_schema.sql). In an isolated demo database only, load [`sql/002_demo_data.sql`](sql/002_demo_data.sql) and check the demo user and tariff data.
 4. Configure n8n credentials locally.
 5. Connect Telegram Trigger to n8n.
 6. Connect OpenAI API credentials.
