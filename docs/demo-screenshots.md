@@ -1,6 +1,6 @@
 # 🖼️ Demo Screenshots
 
-This file is a placeholder for future demo screenshots.
+This guide covers existing portfolio images and proposed additional captures. The [README](../README.md) currently links six images; file presence alone does not confirm their privacy or presentation review.
 
 Recommended screenshots:
 
@@ -14,6 +14,7 @@ Recommended screenshots:
 8. PostgreSQL users / tariffs table
 9. PostgreSQL message history table
 10. Daily parenting tip
+11. Vector store records
 
 ---
 
@@ -25,19 +26,25 @@ Put screenshots here:
 docs/screenshots/
 ```
 
-Suggested file names:
+Current tracked files:
 
 ```text
-docs/screenshots/01-telegram-start.png
 docs/screenshots/02-ai-parent-question.png
-docs/screenshots/03-ai-answer.png
-docs/screenshots/04-request-limit.png
-docs/screenshots/05-payment-offer.png
-docs/screenshots/06-payment-success.png
 docs/screenshots/07-n8n-workflow.png
 docs/screenshots/08-postgresql-users.png
 docs/screenshots/09-postgresql-history.png
 docs/screenshots/10-daily-tip.png
+docs/screenshots/11-vector-store-records.png
+```
+
+Suggested future captures (not present in this revision):
+
+```text
+docs/screenshots/01-telegram-start.png
+docs/screenshots/03-ai-answer.png
+docs/screenshots/04-request-limit.png
+docs/screenshots/05-payment-offer.png
+docs/screenshots/06-payment-success.png
 ```
 
 ---
