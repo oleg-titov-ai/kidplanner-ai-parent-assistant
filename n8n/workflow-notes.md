@@ -34,13 +34,15 @@ Recommended node order:
 
 ```text
 Webhook: Payment Provider Event
+Verify Provider Signature
 Normalize Payment Event
-IF: Payment Succeeded
-PostgreSQL: Save Payment
-PostgreSQL: Add Extra Requests
+IF: Payment Succeeded and Expected Package Matches
+PostgreSQL: Save Payment and Add Extra Requests (one transaction)
 Telegram: Notify User About Successful Payment
 Respond to Webhook
 ```
+
+This is the recommended design, not a confirmation of implementation. In an isolated demo, replay one valid synthetic payment event and verify the request balance increases only once; invalid signatures must not change either payment or balance state. See the [setup checklist](../docs/setup-checklist.md) for payment acceptance criteria.
 
 ---
 
