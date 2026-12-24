@@ -1,6 +1,6 @@
 # 🧩 Architecture
 
-KidPlanner has three main automation flows:
+KidPlanner's reference architecture has three main automation flows. See the [n8n workflow notes](../n8n/workflow-notes.md) for recommended node order and the public workflow placeholder. These diagrams describe the intended integration, not a verified production deployment:
 
 1. Telegram AI assistant flow
 2. Payment / limit extension flow
