@@ -25,9 +25,12 @@ If limit is available: send request to OpenAI
         ↓
 Save question and answer in PostgreSQL
         ↓
+Increment request counter
+        ↓
 Reply to parent in Telegram
 ```
 
+When no requests remain, route to the limit message and payment offer instead of calling OpenAI. Before deployment, verify concurrent requests cannot exceed the available quota; checking the counter before a separate increment is not by itself a concurrency guarantee.
 ---
 
 ## 💳 Payment Flow
