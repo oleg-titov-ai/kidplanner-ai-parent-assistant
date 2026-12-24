@@ -89,7 +89,7 @@ Confirm exported demo conversation bundles contain only synthetic IDs and no pro
 
 Confirm any portfolio export can be regenerated from documented synthetic fixtures without copying production records.
 
-Keep temporary demo exports only as long as needed for review, then remove them from local working directories.
+Keep temporary demo exports only as long as needed for review, then remove the reviewed temporary copies. Verify generated conversation and payment artifacts separately from source fixtures, and do not attach raw scan results or example conversations copied from production to public issues.
 
 ---
 
