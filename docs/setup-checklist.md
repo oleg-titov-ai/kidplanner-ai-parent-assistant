@@ -33,9 +33,8 @@ Use this checklist to deploy a demo or production version of KidPlanner.
 - [ ] Create Telegram credentials in n8n.
 - [ ] Create PostgreSQL credentials in n8n.
 - [ ] Create OpenAI credentials in n8n.
-- [ ] Create Telegram Trigger workflow branch.
-- [ ] Create payment webhook branch.
-- [ ] Create daily tips scheduled branch.
+- [ ] Import the inactive [workflow scaffold](../n8n/workflow-placeholder.json) in a demo n8n instance. Its nodes are not connected in the checked-in export.
+- [ ] Connect and validate the Telegram Trigger, payment webhook, and daily tips branches individually using synthetic inputs and demo credentials; keep automatic triggers inactive until the manual checks pass.
 - [ ] Test AI response flow.
 - [ ] Verify a clear fallback message is sent when the AI request times out.
 - [ ] Verify provider rate limits return a safe user-facing fallback.
