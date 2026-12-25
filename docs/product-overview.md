@@ -4,7 +4,7 @@
 
 Parents often need quick, practical help with everyday questions: routines, sleep, activities, behavior, learning, meals, and family planning. Searching through many articles takes time, while generic chatbots usually do not remember context or enforce usage limits.
 
-KidPlanner turns this into a structured Telegram-based assistant with memory, limits, automation, and optional paid usage.
+KidPlanner is designed as a structured Telegram-based assistant with conversation history, limits, automation, and optional paid usage.
 
 ## Target Users
 
@@ -69,7 +69,7 @@ User receives confirmation
 - request limit control;
 - AI answer generation;
 - PostgreSQL conversation memory;
-- vector storage for contextual retrieval;
+- optional vector storage for contextual retrieval (not implemented by the checked-in demo schema);
 - daily tips scheduler;
 - payment webhook handling;
 - delivery and error logging.
@@ -86,9 +86,9 @@ KidPlanner can be used as:
 
 ## Current MVP Status
 
-The portfolio version demonstrates the complete business flow without exposing production credentials or real user data.
+The portfolio repository contains a demo PostgreSQL schema, synthetic seed data, screenshots, and [workflow notes](../n8n/workflow-notes.md). Its [n8n placeholder](../n8n/workflow-placeholder.json) is inactive and has no node connections; the full business flow requires local configuration, connection, and testing.
 
-Implemented in the documented architecture:
+Intended integration capabilities:
 
 - Telegram conversations;
 - AI responses;
