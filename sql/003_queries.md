@@ -1,6 +1,6 @@
 # Useful SQL Queries
 
-These queries are for local testing and demo inspection.
+These queries are for local testing and demo inspection in an isolated database initialized with [`002_demo_data.sql`](002_demo_data.sql). The inspection queries can return message text and user or payment identifiers; do not capture their results from a live database for portfolio use.
 
 ---
 
@@ -93,6 +93,8 @@ ORDER BY created_at DESC;
 
 ## Reset Demo User Limit
 
+This example resets counters only; it does not delete message history, payment rows, or daily-tip state. It is not a full demo reset or a production entitlement reconciliation.
+
 ```sql
 UPDATE users_tariff_kidplanner
 SET
@@ -105,6 +107,8 @@ WHERE telegram_user_id = 'DEMO_USER_ID';
 ---
 
 ## Add Extra Demo Requests
+
+This manual demo grant adds 50 requests on every execution and is not idempotent. Do not use it to process payment webhooks or retry payments.
 
 ```sql
 UPDATE users_tariff_kidplanner
