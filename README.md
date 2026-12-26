@@ -2,6 +2,8 @@
 
 AI-powered Telegram assistant for parents with PostgreSQL memory, n8n automation, request limits, daily tips, and payment flow.
 
+> Repository status: the demo SQL schema, sample data, message examples and an inactive, disconnected [n8n scaffold](n8n/workflow-placeholder.json) are provided. The assistant, quota, payment and scheduled-tip flows below are intended capabilities, not a verified running service. See the [setup checklist](docs/setup-checklist.md) for the remaining integration checks.
+
 ## 🇬🇧 Short Description
 
 **KidPlanner** is an AI Telegram assistant for parents.
@@ -16,7 +18,7 @@ The project is designed as a portfolio-ready automation template built with **Te
 
 **KidPlanner** — это AI-помощник для родителей в Telegram.
 
-Бот отвечает на вопросы родителей, даёт ежедневные советы, хранит историю обращений в PostgreSQL, учитывает лимиты запросов и может быть подключён к оплате дополнительных запросов.
+Целевой сценарий: бот отвечает на вопросы родителей, даёт ежедневные советы, хранит историю обращений в PostgreSQL и учитывает лимиты запросов. Оплата дополнительных запросов предусмотрена архитектурой. Текущий репозиторий содержит демо-схему и неактивную заготовку workflow; для запуска необходимо подключить и проверить компоненты.
 
 Проект подготовлен как портфолио-шаблон автоматизации на базе **Telegram Bot API, n8n, PostgreSQL, OpenAI API и payment webhooks**.
 
