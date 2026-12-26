@@ -42,7 +42,7 @@ Telegram: Notify User About Successful Payment
 Respond to Webhook
 ```
 
-This is the recommended design, not a confirmation of implementation. In an isolated demo, replay one valid synthetic payment event and verify the request balance increases only once; invalid signatures must not change either payment or balance state. See the [setup checklist](../docs/setup-checklist.md) for payment acceptance criteria.
+This is the recommended design, not a confirmation of implementation. The [demo schema](../sql/001_schema.sql) currently has a nullable `provider_payment_id` without a uniqueness constraint, so a transaction alone does not establish duplicate-payment protection. Durable provider/event identity and atomic crediting remain implementation requirements. In an isolated demo, replay one valid synthetic payment event and verify the request balance increases only once; invalid signatures must not change either payment or balance state. See the [setup checklist](../docs/setup-checklist.md) for payment acceptance criteria.
 
 ---
 
