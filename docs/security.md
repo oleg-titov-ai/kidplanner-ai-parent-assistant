@@ -89,6 +89,8 @@ Confirm exported demo conversation bundles contain only synthetic IDs and no pro
 
 Confirm any portfolio export can be regenerated from documented synthetic fixtures without copying production records.
 
+The [demo schema](../sql/001_schema.sql) includes `message_history_kidplanner.message_text` and `payments_kidplanner.raw_payload`; either may contain sensitive content in a future connected deployment. Review nested payment JSON and free-text conversation fields separately from identifier columns. For portfolio screenshots or exports, generate fresh synthetic rows instead of copying and redacting production records.
+
 Keep temporary demo exports only as long as needed for review, then remove the reviewed temporary copies. Verify generated conversation and payment artifacts separately from source fixtures, and do not attach raw scan results or example conversations copied from production to public issues.
 
 ---
