@@ -36,7 +36,8 @@ Guardado del historial e incremento del contador
 Respuesta en Telegram
 ```
 
-Si no quedan solicitudes, el flujo previsto informa del límite y ofrece un paquete adicional sin llamar a la API de IA. Consulta las [notas del flujo](../n8n/workflow-notes.md) para los criterios de validación de pagos.
+Si no quedan solicitudes, el flujo previsto informa del límite y ofrece un paquete adicional sin llamar a la API de IA. Los contadores del esquema de demostración no implementan un reinicio diario; una fila de pago de ejemplo tampoco acredita solicitudes automáticamente. Consulta las [notas del flujo](../n8n/workflow-notes.md) para los criterios de validación de pagos y los [mensajes de ejemplo](../bot/telegram-message-examples.md) para distinguir la política prevista del estado actual.
+
 ## Tecnologías
 
 - Telegram Bot API
