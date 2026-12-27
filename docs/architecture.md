@@ -81,6 +81,8 @@ PostgreSQL stores:
 - payment records;
 - daily tip delivery state.
 
+The message-history and payment tables reference users by a text `telegram_user_id`, but the checked-in schema has no foreign keys from these tables to the user profile. Deleting a profile does not automatically remove dependent rows. Define a retention and deletion policy for conversation history separately from payment reconciliation; test the policy with an isolated synthetic user and verify unrelated records remain unchanged before describing account deletion as supported.
+
 ---
 
 ## 🔐 Security Model
