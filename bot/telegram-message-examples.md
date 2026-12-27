@@ -4,7 +4,7 @@ Safe demo copy for KidPlanner Telegram bot.
 
 No real parent messages, real child names, user IDs, chat IDs, or private data.
 
-These are illustrative messages for the intended connected workflow. The [demo seed](../sql/002_demo_data.sql) initializes a free limit of 5, 2 used requests and 0 extra requests (3 remaining under the proposed allowance calculation). The schema contains counters but does not implement a daily reset, so the wording about tomorrow is a planned policy, not current behavior. Show payment success only after a validated demo event has durably granted the extra requests exactly once; the sample message is not proof of payment processing.
+These are illustrative messages for the intended connected workflow. The [demo seed](../sql/002_demo_data.sql) initializes a free limit of 5, 2 used requests and 0 extra requests (3 remaining under the proposed allowance calculation). The schema contains counters but does not implement a daily reset, so the wording about tomorrow is a planned policy, not current behavior. The same seed also inserts a synthetic succeeded payment row for 50 extra requests while the user balance remains initialized with 0 extra requests; these are independent fixtures, not a reconciled purchase. Show payment success only after a validated demo event has durably granted the extra requests exactly once and the resulting allowance is reconciled; the sample message is not proof of payment processing.
 
 ---
 
