@@ -24,6 +24,8 @@ ORDER BY created_at DESC;
 
 ## Check Remaining Requests
 
+The arithmetic below reflects the proposed allowance model, not an atomic quota check or a daily reset mechanism. The seeded demo user's initial value is 3 (5 limit + 0 extra − 2 used). A negative result indicates inconsistent or exhausted allowance state to review; it is not an entitlement to a negative number of requests.
+
 ```sql
 SELECT
     telegram_user_id,
@@ -34,7 +36,7 @@ SELECT
     extra_requests,
     (request_limit + extra_requests - requests_used) AS remaining_requests
 FROM users_tariff_kidplanner
-ORDER BY created_at DESC;
+WHERE telegram_user_id = 'DEMO_USER_ID';
 ```
 
 ---
