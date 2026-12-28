@@ -17,6 +17,7 @@ SELECT
     is_active,
     created_at
 FROM users_tariff_kidplanner
+WHERE telegram_user_id = 'DEMO_USER_ID'
 ORDER BY created_at DESC;
 ```
 
@@ -51,6 +52,7 @@ SELECT
     tokens_used,
     created_at
 FROM message_history_kidplanner
+WHERE telegram_user_id = 'DEMO_USER_ID'
 ORDER BY created_at DESC
 LIMIT 50;
 ```
@@ -59,19 +61,19 @@ LIMIT 50;
 
 ## Check Successful Payments
 
+Use a read-only aggregate for the synthetic user rather than exposing individual payment identifiers. The sum is stored payment metadata, not proof that the user's allowance was credited or that events were processed only once.
+
 ```sql
 SELECT
-    telegram_user_id,
-    provider,
-    provider_payment_id,
-    amount,
     currency,
-    status,
-    extra_requests_added,
-    created_at
+    COUNT(*) AS payment_rows,
+    SUM(amount) AS recorded_amount,
+    SUM(extra_requests_added) AS recorded_extra_requests
 FROM payments_kidplanner
-WHERE status = 'succeeded'
-ORDER BY created_at DESC;
+WHERE telegram_user_id = 'DEMO_USER_ID'
+  AND status = 'succeeded'
+GROUP BY currency
+ORDER BY currency;
 ```
 
 ---
