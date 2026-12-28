@@ -14,7 +14,7 @@ Recommended screenshots:
 8. PostgreSQL users / tariffs table
 9. PostgreSQL message history table
 10. Daily parenting tip
-11. Vector store records
+11. Vector store records (illustrative; the checked-in [PostgreSQL schema](../sql/001_schema.sql) does not define a vector-store table)
 
 ---
 
