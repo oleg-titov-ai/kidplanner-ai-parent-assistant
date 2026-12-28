@@ -46,6 +46,8 @@ Send tip in Telegram
 Save delivery result
 ```
 
+The [demo schema](../sql/001_schema.sql) stores `last_sent_at` on the user and a catalog of tips, but has no per-recipient delivery-history table. Treat delivery auditing and retry tracking as planned functionality; one timestamp alone cannot reconstruct delivery attempts or their outcomes.
+
 ### 3. Buy Extra Requests
 
 ```text
