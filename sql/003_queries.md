@@ -44,6 +44,8 @@ WHERE telegram_user_id = 'DEMO_USER_ID';
 
 ## Check Message History
 
+Use the row ID as a deterministic tie-breaker when multiple messages have the same timestamp; it does not establish the order of external delivery events.
+
 ```sql
 SELECT
     telegram_user_id,
@@ -53,7 +55,7 @@ SELECT
     created_at
 FROM message_history_kidplanner
 WHERE telegram_user_id = 'DEMO_USER_ID'
-ORDER BY created_at DESC
+ORDER BY created_at DESC, id DESC
 LIMIT 50;
 ```
 
