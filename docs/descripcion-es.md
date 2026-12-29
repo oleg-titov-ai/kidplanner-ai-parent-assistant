@@ -36,7 +36,7 @@ Guardado del historial e incremento del contador
 Respuesta en Telegram
 ```
 
-Si no quedan solicitudes, el flujo previsto informa del límite y ofrece un paquete adicional sin llamar a la API de IA. Los contadores del esquema de demostración no implementan un reinicio diario; una fila de pago de ejemplo tampoco acredita solicitudes automáticamente. Consulta las [notas del flujo](../n8n/workflow-notes.md) para los criterios de validación de pagos y los [mensajes de ejemplo](../bot/telegram-message-examples.md) para distinguir la política prevista del estado actual.
+Si no quedan solicitudes, el flujo previsto informa del límite y ofrece un paquete adicional sin llamar a la API de IA. Los contadores del esquema de demostración no implementan un reinicio diario; una fila de pago de ejemplo tampoco acredita solicitudes automáticamente. La normalización de ejemplo no conserva el identificador original de la actualización de Telegram. Antes de conectar el flujo, comprueba con una actualización sintética repetida que no se descuenten dos solicitudes ni se duplique el historial. Consulta las [notas del flujo](../n8n/workflow-notes.md) para los criterios de validación de pagos y los [mensajes de ejemplo](../bot/telegram-message-examples.md) para distinguir la política prevista del estado actual.
 
 Para los consejos diarios, el [esquema de demostración](../sql/001_schema.sql) contiene un catálogo de consejos y el campo `last_sent_at` del usuario, pero no una tabla de historial de entregas por destinatario. El registro de intentos, resultados y reintentos sigue pendiente.
 
