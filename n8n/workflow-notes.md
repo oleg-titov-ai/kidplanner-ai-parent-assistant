@@ -84,6 +84,8 @@ return {
 
 Before a connected workflow upserts a user, validate that the Telegram update has a usable user ID and chat ID. The fallback strings in this normalization example are synthetic placeholders only; persisting them for missing identities would merge unrelated requests under the same demo user (the schema makes `telegram_user_id` unique). Test an incomplete synthetic update and require no user upsert, quota change, history write, or AI provider call. The disconnected scaffold does not enforce this validation.
 
+The example also omits the original Telegram update identity, and the demo message-history schema has no unique external message key. Define replay protection before connecting the flow: replay the same synthetic update and verify that it does not consume quota twice or create duplicate conversation history.
+
 ---
 
 ## 🔐 Public Demo Rules
