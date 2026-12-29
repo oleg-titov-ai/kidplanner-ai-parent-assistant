@@ -30,7 +30,7 @@ Increment request counter
 Reply to parent in Telegram
 ```
 
-When no requests remain, route to the limit message and payment offer instead of calling OpenAI. Before deployment, verify concurrent requests cannot exceed the available quota; checking the counter before a separate increment is not by itself a concurrency guarantee.
+When no requests remain, route to the limit message and payment offer instead of calling OpenAI. Before deployment, verify concurrent requests cannot exceed the available quota; checking the counter before a separate increment is not by itself a concurrency guarantee. The demo schema also defines integer quota counters without non-negative check constraints. Define and test the allowed counter ranges and atomic quota updates with synthetic users before connecting the assistant; a stored integer alone does not establish a valid remaining allowance.
 ---
 
 ## 💳 Payment Flow
