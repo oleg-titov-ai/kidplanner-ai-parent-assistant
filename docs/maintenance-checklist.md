@@ -6,9 +6,7 @@ Review message-history retention and deletion behavior before connecting a new p
 
 Use synthetic profiles when testing exports, screenshots, and support logs so no real family details enter repository history.
 
-Confirm expired plans cannot consume paid-request balances after the billing period ends.
-
-Test request-limit resets at the configured billing boundary to prevent early or delayed quota renewal.
+Before implementing time-limited plans, define expiry and renewal semantics: the [demo user schema](../sql/001_schema.sql) has a tariff and counters but no billing-period start or end fields. Once those rules are implemented, verify expired plans cannot consume paid-request balances contrary to the documented policy, and test quota resets immediately before, at, and after the billing boundary with synthetic timestamps.
 
 Restore a recent synthetic backup in a disposable environment periodically to confirm migrations and recovery instructions still work.
 
