@@ -9,7 +9,7 @@ This file keeps lightweight maintenance rules for KidPlanner AI Parent Assistant
 - Check subscription and request-count logic after database changes.
 - Keep parent-facing copy clear and safe.
 - Update product notes when scope changes.
-- Confirm read-only demo previews remain side-effect free before refreshing portfolio screenshots.
+- Confirm read-only demo previews remain side-effect free before refreshing portfolio screenshots. In the [SQL examples](../sql/003_queries.md), use the `SELECT` sections for inspection; the reset and extra-request examples are `UPDATE` statements for isolated synthetic fixtures, not read-only preview steps.
 
 ## Safe Data Rules
 
