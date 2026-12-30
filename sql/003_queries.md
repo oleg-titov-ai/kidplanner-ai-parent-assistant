@@ -63,7 +63,7 @@ LIMIT 50;
 
 ## Check Successful Payments
 
-Use a read-only aggregate for the synthetic user rather than exposing individual payment identifiers. The sum is stored payment metadata, not proof that the user's allowance was credited or that events were processed only once.
+Use a read-only aggregate for the synthetic user rather than exposing individual payment identifiers. After one seed load into an empty demo database, expect one successful payment row for 199 RUB with 50 recorded extra requests. The seed appends another payment row on every load; compare against the fresh baseline rather than assuming a repeated seed is idempotent. The sum is stored payment metadata, not proof that the user's allowance was credited or that events were processed only once.
 
 ```sql
 SELECT
