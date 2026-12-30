@@ -71,7 +71,7 @@ Update last_sent_at in PostgreSQL
 
 ## 🗄️ PostgreSQL Role
 
-In the [demo schema](../sql/001_schema.sql), the user profile contains `last_sent_at`, while the tips table contains content and an active flag. There is no separate per-user, per-date delivery ledger. A timestamp alone cannot establish duplicate protection or track failed sends; verify the planned delivery-state design with synthetic users before enabling the scheduler.
+In the [demo schema](../sql/001_schema.sql), the user profile contains `last_sent_at`, while the tips table contains content, language, age group and an active flag. The user profile has no language or age-group preference fields; the schema does not yet support matching tips to those preferences. Define explicit defaults and verify selection with fictional profiles before describing delivery as personalized. There is no separate per-user, per-date delivery ledger. A timestamp alone cannot establish duplicate protection or track failed sends; verify the planned delivery-state design with synthetic users before enabling the scheduler.
 
 PostgreSQL stores:
 
