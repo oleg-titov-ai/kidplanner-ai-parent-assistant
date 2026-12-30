@@ -1,6 +1,6 @@
 # Maintenance Checks
 
-Before a demo or release:
+Use this checklist for a connected demo or release. The [current scaffold](product-overview.md#current-mvp-status) is inactive; payment processing, delivery, voice requests and recovery checks are acceptance criteria for future integrations, not claims of existing support. For the unconnected demo, review synthetic fixtures and documentation without enabling production services.
 
 - Verify payment events are processed idempotently.
 - Confirm failed or refunded events do not increase request limits.
