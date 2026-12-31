@@ -4,7 +4,7 @@
 
 **KidPlanner** es un proyecto de referencia para un asistente de inteligencia artificial para padres en Telegram.
 
-El bot ayuda con preguntas cotidianas sobre rutinas, sueño, actividades, aprendizaje y organización familiar. La solución utiliza n8n para coordinar los flujos, PostgreSQL para guardar usuarios e historial, y una API de IA para generar respuestas.
+El caso de uso previsto es ayudar con preguntas cotidianas sobre rutinas, sueño, actividades, aprendizaje y organización familiar. La arquitectura propone n8n para coordinar los flujos, PostgreSQL para guardar usuarios e historial, y una API de IA para generar respuestas. El repositorio demuestra el diseño, no un asistente en funcionamiento.
 
 El repositorio incluye un esquema de demostración en PostgreSQL, datos sintéticos y un [flujo de ejemplo de n8n](../n8n/workflow-placeholder.json) inactivo y sin conexiones entre nodos. Las integraciones deben configurarse y probarse localmente.
 
