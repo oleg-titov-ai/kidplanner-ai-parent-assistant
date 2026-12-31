@@ -25,7 +25,7 @@ ORDER BY created_at DESC;
 
 ## Check Remaining Requests
 
-The arithmetic below reflects the proposed allowance model, not an atomic quota check or a daily reset mechanism. The seeded demo user's initial value is 3 (5 limit + 0 extra − 2 used). A negative result indicates inconsistent or exhausted allowance state to review; it is not an entitlement to a negative number of requests.
+The arithmetic below reflects the proposed allowance model, not an atomic quota check or a daily reset mechanism. The seeded demo user's initial value is 3 (5 limit + 0 extra − 2 used). A negative result indicates inconsistent or exhausted allowance state to review; it is not an entitlement to a negative number of requests. This query does not filter on `is_active`; positive arithmetic for an inactive profile is not permission to call the AI provider. A missing demo user yields no row, not a zero balance. Handle identity and active status separately in the planned workflow.
 
 ```sql
 SELECT
