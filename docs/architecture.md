@@ -51,6 +51,8 @@ PostgreSQL updates user request balance
 Bot notifies parent in Telegram
 ```
 
+The [demo schema](../sql/001_schema.sql) stores payment status as text (default `pending`) and allows a missing `provider_payment_id`; there is no unique constraint on provider/payment identity. A payment row alone does not establish that the webhook was authenticated or that extra requests were credited exactly once. Define the event identity and allowed status transitions, then verify duplicate and out-of-order synthetic events in an isolated database before enabling this flow.
+
 ---
 
 ## 🌅 Daily Tips Flow
