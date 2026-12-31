@@ -83,7 +83,7 @@ Confirm public prompt examples contain synthetic family context only and cannot 
 
 Review any exported demo reports separately from source files because generated output may reintroduce identifiers not present in fixtures.
 
-Confirm example AI prompts and responses avoid embedding real timestamps, locations, or family-specific context copied from production conversations.
+Confirm example AI prompts and responses avoid embedding real timestamps, locations, or family-specific context copied from production conversations. If a future assistant adds stored conversation context to an AI request, review the entire assembled prompt and provider request logs, not just the latest user message; use synthetic history for portfolio examples.
 
 Confirm exported demo conversation bundles contain only synthetic IDs and no provider-specific payment references before publication.
 
