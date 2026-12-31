@@ -51,7 +51,7 @@ docs/screenshots/06-payment-success.png
 
 ## 🔐 Screenshot Safety Rules
 
-Before uploading screenshots, blur or replace:
+Capture screenshots from an isolated demo environment with synthetic records from the outset. If a capture contains live values, recreate it with safe fixtures before publishing. Inspect the entire image, including window titles, background tabs, notifications and table rows, for:
 
 - real parent names;
 - real child names;
