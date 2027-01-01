@@ -42,9 +42,7 @@ Use this checklist to deploy a demo or production version of KidPlanner.
 - [ ] Confirm workflow error logs redact user messages and payment identifiers.
 - [ ] Use anonymized, fictional parent and child details in demo prompts and screenshots.
 - [ ] Test limit handling.
-- [ ] Test payment success handling.
-- [ ] Test duplicate payment event handling.
-- [ ] Confirm payment status and request balance stay consistent after retries.
+- [ ] Complete the synthetic payment success, failure and replay scenarios in section 4; reconcile payment status, request balance and audit records after retries.
 - [ ] Confirm payment-limit changes leave a non-sensitive audit record for troubleshooting.
 - [ ] Verify payment status and request-limit updates commit atomically in one database transaction.
 - [ ] Test daily tip delivery.
