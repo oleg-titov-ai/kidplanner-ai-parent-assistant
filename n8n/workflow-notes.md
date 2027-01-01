@@ -26,6 +26,8 @@ Telegram: Send Limit Message
 Telegram: Send Payment Offer
 ```
 
+The inactive [workflow placeholder](workflow-placeholder.json) returns a fixed demo identity and a constant balance of 3 in its quota query; the history node contains only an SQL comment and the Telegram answer node has fixed text. Connecting the nodes alone would not demonstrate quota enforcement, persisted conversation history, or forwarding the generated AI response. Replace those fixtures locally and verify each handoff with synthetic input before enabling the branch.
+
 ---
 
 ## 💳 Payment Webhook Branch
