@@ -82,6 +82,8 @@ ORDER BY currency;
 
 ## Check Daily Tips
 
+This lists active catalog entries only; it does not select eligible recipients, match a user's language or age preferences, or establish which tips were sent. Use the row ID as a tie-breaker for repeatable inspection when multiple entries share a creation timestamp.
+
 ```sql
 SELECT
     id,
@@ -92,7 +94,7 @@ SELECT
     created_at
 FROM daily_tips_kidplanner
 WHERE is_active = TRUE
-ORDER BY created_at DESC;
+ORDER BY created_at DESC, id DESC;
 ```
 
 ---
