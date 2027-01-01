@@ -60,6 +60,8 @@ Telegram: Send Daily Tip
 PostgreSQL: Update last_sent_at
 ```
 
+The disconnected placeholder has a 24-hour interval trigger and a Telegram node with a single fixed demo chat and message. It does not select eligible users or tips, persist delivery state, or establish a local-time delivery schedule. Before connecting it, define the timezone and delivery-day key; test two synthetic recipients, including one ineligible recipient, and a repeated trigger for the same delivery day.
+
 ---
 
 ## 🧠 Example Telegram Message Normalization
