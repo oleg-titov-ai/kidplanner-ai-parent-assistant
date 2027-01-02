@@ -116,7 +116,7 @@ WHERE telegram_user_id = 'DEMO_USER_ID';
 
 ## Add Extra Demo Requests
 
-This manual demo grant adds 50 requests on every execution and is not idempotent. Do not use it to process payment webhooks or retry payments.
+This manual demo grant adds 50 requests on every matching execution and is not idempotent. Both counter updates in this guide match the unique demo user ID without checking `is_active`: a missing user causes zero rows to change, while an inactive demo user can still be updated. Check that the intended synthetic profile exists and is active, inspect the affected row count, and compare the allowance before and after the operation. Do not use the grant to process payment webhooks or retry payments.
 
 ```sql
 UPDATE users_tariff_kidplanner
