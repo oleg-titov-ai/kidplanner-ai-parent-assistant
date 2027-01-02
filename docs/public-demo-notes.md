@@ -15,4 +15,4 @@ Use this note when preparing a public demo of the repository.
 - Check that the README is current.
 - Check that screenshots are safe.
 - Check that examples do not reveal private family data.
-- Check that product notes match the current scope. For a payment walkthrough, compare the synthetic user's request balance before and after the simulated event in an isolated database, and label any untested retry behavior explicitly. Never grant requests or create payments in a production account for a portfolio capture.
+- Check that product notes match the current scope. For a payment walkthrough, start with a fresh isolated database and inspect the synthetic user's remaining allowance and successful-payment aggregate using the [SQL examples](../sql/003_queries.md). The initial allowance is 3 even though the seed records a successful payment with 50 extra requests; the payment row is an illustrative fixture, not evidence that crediting occurred. Compare actual allowance changes and payment records separately, and label any untested retry behavior explicitly. Never grant requests or create payments in a production account for a portfolio capture.
