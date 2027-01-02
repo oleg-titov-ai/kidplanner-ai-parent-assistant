@@ -12,7 +12,7 @@ Restore a recent synthetic backup in a disposable environment periodically to co
 
 Run one synthetic account-deletion test and confirm related conversation data is removed or anonymized according to the documented retention policy.
 
-Run a fixed set of synthetic prompts after model or prompt updates to catch unexpected changes in tone, formatting, and actionability.
+After model or prompt updates, use the same synthetic prompt set with the documented model and prompt revision. Review tone, formatting, actionable suggestions, and responses to out-of-scope requests against explicit expectations; compare behavior rather than requiring identical generated wording. Keep the prompts and review notes free of real family details, and mark this check pending until the assistant workflow is connected.
 
 Inspect one test export to confirm child names, birthdays, and message text are omitted or replaced with synthetic values.
 
